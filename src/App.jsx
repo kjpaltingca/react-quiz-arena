@@ -11,7 +11,7 @@ function App() {
 
     async function load() {
       try {
-        const res = await fetch('/question.json')
+        const res = await fetch('/questions.json')
         if (!res.ok) throw new Error('HTTP ' + res.status)
         const data = await res.json()
         if (!ignore) {
